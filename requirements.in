@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+httpx
+structlog
+opentelemetry-api
+opentelemetry-sdk
