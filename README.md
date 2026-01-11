@@ -19,9 +19,9 @@ The system consists of three interconnected services:
 
 ```mermaid
 graph LR
-    User -->|POST /checkout| GW[API Gateway\n(Port 8000)]
-    GW -->|POST /pay| Pay[Payment Service\n(Port 8001)]
-    GW -->|GET /inventory| Inv[Inventory Service\n(Port 8002)]
+    User -->|POST /checkout| GW["API Gateway<br/>(Port 8000)"]
+    GW -->|POST /pay| Pay["Payment Service<br/>(Port 8001)"]
+    GW -->|GET /inventory| Inv["Inventory Service<br/>(Port 8002)"]
     
     style GW fill:#ff9f43,stroke:#333,stroke-width:2px
     style Pay fill:#ee5253,stroke:#333,stroke-width:2px
