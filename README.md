@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge&logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.109%2B-009688?style=for-the-badge&logo=fastapi)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-Enabled-purple?style=for-the-badge&logo=opentelemetry)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 **ProdSentinel Fake Services** is a "Chaos Generator" and telemetry emitter designed to simulate a realistic microservices environment. It generates structured logs, distributed traces, and deterministic failures (latency, errors) to test the observation capabilities of the ProdSentinel platform.
 
