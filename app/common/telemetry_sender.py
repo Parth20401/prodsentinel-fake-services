@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from uuid import uuid4
 import os
 
-PRODSENTINEL_URL = os.getenv("PRODSENTINEL_URL", "http://localhost:8080")
+PRODSENTINEL_URL = os.getenv("PRODSENTINEL_URL", "http://localhost:8000")
 
 async def send_log_to_prodsentinel(
     service_name: str,

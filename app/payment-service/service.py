@@ -12,6 +12,10 @@ async def authorize_payment(order_id: str, item_id: str, trace_id: str = None):
     if random.random() < 0.01:
         raise TimeoutError("Payment gateway timeout")
 
+    # Deterministic failure for testing
+    if "fail-pay" in order_id:
+        raise ValueError("Payment declined by issuer")
+
     headers = {}
     if trace_id:
         headers["x-request-id"] = trace_id
